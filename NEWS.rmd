@@ -21,6 +21,13 @@ knitr::opts_chunk$set(
 cat(paste0("Last Update: ",Sys.time()))
 ```
 
+# LowerBoiseBCGCalc 0.0.0.9039 (2026-12-28)
+
+* refactor: Update ShinyTHML_About_1About.Rmd
+    + Add final report and link
+    + Update links from www to be local to the app not the web
+    + Update CSV links to download instead of open
+
 # LowerBoiseBCGCalc 0.0.0.9038 (2026-08-26)
 
 * refactor: Modify "BCG_3metmemb_xtab_METRICSORT.csv" for alternate rules, Issue #3

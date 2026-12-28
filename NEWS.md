@@ -1,11 +1,18 @@
 LowerBoiseBCGCalc-NEWS
 ================
 <Ben.Block@tetratech.com>
-2026-08-26 13:19:36.691413
+2026-12-28 10:00:44.061429
 
 <!-- NEWS.md is generated from NEWS.Rmd. Please edit that file -->
 
-    #> Last Update: 2026-08-26 13:19:36.716709
+    #> Last Update: 2026-12-28 10:00:44.091054
+
+# LowerBoiseBCGCalc 0.0.0.9039 (2026-12-28)
+
+- refactor: Update ShinyTHML_About_1About.Rmd
+  - Add final report and link
+  - Update links from www to be local to the app not the web
+  - Update CSV links to download instead of open
 
 # LowerBoiseBCGCalc 0.0.0.9038 (2026-08-26)
 
