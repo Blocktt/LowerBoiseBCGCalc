@@ -1,11 +1,15 @@
 LowerBoiseBCGCalc-NEWS
 ================
 <Ben.Block@tetratech.com>
-2026-12-28 10:00:44.061429
+2026-12-28 10:08:02.467624
 
 <!-- NEWS.md is generated from NEWS.Rmd. Please edit that file -->
 
-    #> Last Update: 2026-12-28 10:00:44.091054
+    #> Last Update: 2026-12-28 10:08:02.565377
+
+# LowerBoiseBCGCalc 1.0.0 (2026-12-28)
+
+- docs: Update to version 1.0.0
 
 # LowerBoiseBCGCalc 0.0.0.9039 (2026-12-28)
 
